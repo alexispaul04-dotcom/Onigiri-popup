@@ -1,0 +1,90 @@
+/* Minimal CSS for Onigiri Pop-Up site */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #fafafc;
+  color: #222;
+  line-height: 1.6;
+}
+a { color: #1d4ed8; text-decoration: none; }
+a.btn, button.btn {
+  display: inline-block;
+  padding: 0.6em 1.4em;
+  background: #1d4ed8;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-align: center;
+  text-decoration: none;
+}
+a.btn.ghost { background: #fff; color: #1d4ed8; border: 1px solid #1d4ed8; }
+a.btn:hover, button.btn:hover { background: #111827; }
+header.site-header { background: #111827; color: #fff; }
+.nav.container { display: flex; align-items: center; justify-content: space-between; padding: 1em 0; }
+.brand { display: flex; align-items: center; gap: 0.5em; font-weight: 700; color: #fff; }
+.nav-menu { display: flex; gap: 1em; list-style: none; margin: 0; padding: 0; }
+.nav-menu li a { color: #fff; font-weight: 500; }
+.nav-toggle { display: none; background: none; font-size: 2em; color: #fff; border: none; cursor: pointer; }
+@media (max-width: 700px) {
+  .nav-menu { flex-direction: column; background: #192145; position: absolute; top: 60px; left: 0; right: 0; display: none; }
+  .nav-menu.open { display: flex; }
+  .nav-toggle { display: block; }
+}
+.container { max-width: 900px; margin: 0 auto; padding: 1em; }
+.hero { display: flex; flex-wrap: wrap; gap: 2em; align-items: center; margin-top: 2em; }
+.hero-text { flex: 1; min-width: 250px; }
+.hero-media { flex: 1; min-width: 200px; height: 220px; background: url('assets/logo.png') center/contain no-repeat #dbeafe; border-radius: 16px; }
+.cta-row { display: flex; gap: 1em; margin-top: 1em; }
+.section { margin-top: 2em; }
+.section-head h2 { margin-bottom: 0.2em; font-size: 2em; }
+.section-head .muted { color: #555; font-size: 0.9em; }
+.cards { display: flex; gap: 1em; flex-wrap: wrap; }
+.card { background: #fff; border-radius: 8px; box-shadow: 0 2px 8px #0001; padding: 1em; flex: 1; min-width: 170px; }
+.card h3 { margin-top: 0; }
+.price { color: #1d4ed8; font-weight: bold; }
+.grid-3 { display: flex; gap: 1em; }
+.tile { background: #fff; border-radius: 8px; box-shadow: 0 2px 8px #0001; padding: 1em; flex: 1; text-align: center; }
+.timeline { list-style: none; margin: 0; padding: 0; }
+.timeline li { margin-bottom: 1em; display: flex; gap: 1em; align-items: center; }
+.timeline time { font-weight: bold; color: #1d4ed8; }
+.about-grid { display: flex; gap: 2em; }
+.about-grid p { flex: 2; }
+.checks { padding-left: 1em; }
+.checks li:before { content: "✓ "; color: #16a34a; font-weight: bold; }
+.contact-form { display: flex; flex-direction: column; gap: 1em; max-width: 400px; }
+.contact-form label { display: flex; flex-direction: column; font-weight: 500; }
+input, textarea { padding: 0.7em; border: 1px solid #ccc; border-radius: 5px; font-size: 1em; }
+input:focus, textarea:focus { outline: 2px solid #1d4ed8; }
+footer.site-footer { background: #111827; color: #fff; margin-top: 2em; padding: 1em 0; }
+.footer-grid { display: flex; justify-content: space-between; align-items: center; gap: 2em; }
+.footer-links { list-style: none; display: flex; gap: 1em; margin: 0; padding: 0; }
+.footer-links a { color: #fff; }
+.muted { color: #555; }
+.tiny { font-size: 0.8em; color: #555; margin-top: 1em; }
+.accent { color: #f59e42; font-weight: bold; }
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: 1000;
+}
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  width: auto;
+  height: auto;
+  background: #1d4ed8;
+  color: #fff;
+  padding: 0.5em;
+  border-radius: 6px;
+}
+@media (max-width: 900px) {
+  .hero, .about-grid, .grid-3, .cards, .footer-grid { flex-direction: column; gap: 1em; }
+  .container { padding: 0.5em; }
+}

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Onigiri Pop-Up | Fresh, Affordable, Joyful</title>
+  <meta name="description" content="Hand-shaped onigiri pop-up for college students — fresh, portable, and affordable with seasonal flavors." />
+  <meta property="og:title" content="Onigiri Pop-Up" />
+  <meta property="og:description" content="Fresh, portable, affordable onigiri with seasonal flavors." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com" />
+  <meta name="theme-color" content="#111827" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="Onigiri Pop-Up Home">
+        <img src="assets/logo.png" alt="Onigiri Pop-Up logo" width="36" height="36" />
+        <span>Onigiri Pop-Up</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+        <span class="sr-only">Toggle menu</span>☰
+      </button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a class="btn" href="#contact">Pre-Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero container">
+      <div class="hero-text">
+        <h1>Fresh, portable, affordable <span class="accent">onigiri</span>.</h1>
+        <p class="lead">Hand-shaped rice triangles with flavorful fillings — perfect between classes. Seasonal drops + Cali-inspired flavors.</p>
+        <div class="cta-row">
+          <a class="btn" href="#menu">See today’s menu</a>
+          <a class="btn ghost" href="#schedule">Find us on campus</a>
+        </div>
+        <p class="tiny">Updated 2025-10-20. Edit text in <code>index.html</code>.</p>
+      </div>
+      <div class="hero-media" role="img" aria-label="Onigiri arranged neatly on a board"></div>
+    </section>
+
+    <section id="menu" class="section container">
+      <header class="section-head">
+        <h2>Menu</h2>
+        <p class="muted">Core favorites + (some) coming soon.</p>
+      </header>
+      <div class="cards">
+        <article class="card">
+          <h3>Classic Tuna Mayo</h3>
+          <p>Rich tuna with Japanese mayo, wrapped in nori.</p>
+          <p class="price">$3–$5</p>
+        </article>
+        <article class="card">
+          <h3>Spicy Salmon</h3>
+          <p>Salmon, chili, scallions — a gentle kick.</p>
+          <p class="price">$3–$5</p>
+        </article>
+        <article class="card">
+          <h3>Coming Soon</h3>
+        </article>
+        <article class="card">
+          <h3>Coming Soon</h3>
+        </article>
+      </div>
+      <p class="tiny">Allergen info available at pickup. Ask about gluten-free nori.</p>
+    </section>
+
+    <section id="pricing" class="section container">
+      <header class="section-head">
+        <h2>Pricing</h2>
+        <p class="muted">Simple, student-friendly pricing. (No drinks included.)</p>
+      </header>
+      <div class="grid-3">
+        <div class="tile">
+          <h3>Single</h3>
+          <p>Pick any flavor.</p>
+          <strong>$3–$5</strong>
+        </div>
+        <div class="tile">
+          <h3>2-Pack</h3>
+          <p>Bundle and save a bit.</p>
+          <strong>$8</strong>
+        </div>
+        <div class="tile">
+          <h3>5-Pack</h3>
+          <p>Share with friends.</p>
+          <strong>$18</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="section container">
+      <header class="section-head">
+        <h2>Pop-Up Schedule</h2>
+        <p class="muted">Catch our next event on campus.</p>
+      </header>
+      <ul class="timeline">
+        <li>
+          <time datetime="2025-10-07">Tuesday, Oct 7</time>
+          <div>
+            <strong>SJSU — International House</strong>
+            <p>8:00 PM to 9:30 PM</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about" class="section container">
+      <header class="section-head">
+        <h2>About</h2>
+        <p class="muted">Joyful eating + cultural connection.</p>
+      </header>
+      <div class="about-grid">
+        <p>Our pop-up brings hand-shaped onigiri to campus with seasonal flavors and quick service. We keep it affordable for students and focus on freshness, speed, and taste.</p>
+        <ul class="checks">
+          <li>Made fresh with a food-safe workflow</li>
+          <li>Portable portions for busy schedules</li>
+          <li>Rotating Cali-inspired flavors</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <header class="section-head">
+        <h2>Pre-Order / Contact</h2>
+        <p class="muted">Reserve ahead, ask a question, or request a flavor.</p>
+      </header>
+      <form class="contact-form" name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact" />
+        <label>Full name
+          <input type="text" name="name" required />
+        </label>
+        <label>Email
+          <input type="email" name="email" required />
+        </label>
+        <label>Message
+          <textarea name="message" rows="5" placeholder="Pick-up time, quantity, flavors…"></textarea>
+        </label>
+        <button class="btn" type="submit">Send</button>
+      </form>
+      <p class="tiny">Tip: Host on Netlify or GitHub Pages. Netlify will auto-handle this form.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#home">
+          <img src="assets/logo.png" alt="Onigiri Pop-Up logo" width="24" height="24" />
+          <span>Onigiri Pop-Up</span>
+        </a>
+        <p class="muted">© 2025 Onigiri Pop-Up</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#contact">Pre-Order</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
